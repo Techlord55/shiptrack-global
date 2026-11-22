@@ -241,21 +241,10 @@ export default function TermsOfService() {
               <p className="text-gray-900">
                 <strong>Email:</strong>{" "}
                 <a
-                  href="mailto:legal@shiptrackglobal.com"
-                  className="text-purple-600 hover:underline"
-                >
-                 shiptrackglobal@gmail.com
-
-                </a>
-              </p>
-              <p className="text-gray-900">
-                <strong>Support:</strong>{" "}
-                <a
                   href="mailto:support@shiptrackglobal.com"
                   className="text-purple-600 hover:underline"
                 >
-                 shiptrackglobal@gmail.com
-
+                  support@shiptrackglobal.com
                 </a>
               </p>
               <p className="text-gray-900">

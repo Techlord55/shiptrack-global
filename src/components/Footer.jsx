@@ -5,7 +5,7 @@
 "use client"
 import React from 'react';
 import Link from 'next/link';
-import { Headphones, MapPin } from 'lucide-react';
+import { Headphones, MapPin, Mail } from 'lucide-react';
 
 export default function Footer() {
   const handleCookieConsent = () => {
@@ -97,7 +97,12 @@ export default function Footer() {
                 <Headphones className="w-4 h-4" />
                 <span>+1 929 782 9204</span>
               </li>
-              <li>support@shiptrackgl.com</li>
+              <li className="flex items-center gap-2">
+                <Mail className="w-4 h-4" />
+                <a href="mailto:support@shiptrackglobal.com" className="hover:text-white transition">
+                  support@shiptrackglobal.com
+                </a>
+              </li>
               <li className="pt-4">
                 <div className="flex gap-3">
                   <a 

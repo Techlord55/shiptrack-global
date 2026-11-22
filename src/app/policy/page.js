@@ -94,8 +94,7 @@ export default function PrivacyPolicy() {
             <p className="text-gray-900">
               <strong>Email:</strong>{" "}
               <a href="mailto:support@shiptrackglobal.com" className="text-purple-600 hover:underline">
-               shiptrackglobal@gmail.com
-
+                support@shiptrackglobal.com
               </a>
             </p>
           </div>
